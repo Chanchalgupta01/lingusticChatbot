@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gyan Sarthi · Neon Campus Assistant</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="chat-container">
+    <div class="neon-glow"></div>
+
+    <!-- HEADER -->
+    <div class="chat-header">
+        <div class="chat-title">
+            <i class="fas fa-graduation-cap"></i>
+            <h2>Gyan Sarthi</h2>
+        </div>
+        <div class="header-controls">
+            <button class="header-btn" id="minimizeBtn"><i class="fas fa-window-minimize"></i></button>
+            <button class="header-btn" id="closeBtn"><i class="fas fa-times"></i></button>
+        </div>
+    </div>
+
+    <!-- LANGUAGE SELECTOR -->
+    <div class="language-selector">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="hi">हि</button>
+        <button class="lang-btn" data-lang="ta">த</button>
+        <button class="lang-btn" data-lang="te">తె</button>
+        <button class="lang-btn" data-lang="bn">বাং</button>
+        <button class="lang-btn" data-lang="ml">മ</button>
+    </div>
+
+    <!-- CHAT AREA -->
+    <div class="message-area" id="messageArea">
+        <div class="welcome-message">
+            <h3>✨ नमस्ते · Hello ✨</h3>
+            <p>
+                I'm <strong>Gyan Sarthi</strong>, your 24/7 campus assistant.<br>
+                Ask about fees, scholarships, exams, notices, admin.<br>
+        
+            </p>
+        </div>
+    </div>
+
+    <!-- INPUT AREA -->
+    <div class="input-area">
+        <input type="file" id="imageUpload" accept="image/*" hidden>
+        <button class="action-btn" id="imageButton"><i class="fas fa-image"></i></button>
+        <button class="action-btn" id="voiceButton"><i class="fas fa-microphone"></i></button>
+        <input type="text" id="messageInput" placeholder="Type your query...">
+        <button class="action-btn" id="sendButton"><i class="fas fa-paper-plane"></i></button>
+    </div>
+</div>
+
+<!-- External JS -->
+<script src="script.js"></script>
+</body>
+</html>
